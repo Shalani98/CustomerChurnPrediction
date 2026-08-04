@@ -1,0 +1,6 @@
+gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,prediction,probability,churn_probability,probability_label
+Female,1,Yes,No,12,Yes,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,700.0,850.0,Churn,1.0,1.0,Churn Probability
+Male,0,Yes,No,72,Yes,No,DSL,Yes,No,No,Yes,No,No,Two year,Yes,Electronic check,70.0,850.0,No Churn,0.9766,0.0234,No Churn Probability
+Male,0,Yes,No,12,Yes,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,70.0,850.0,No Churn,0.8357,0.1643,No Churn Probability
+Female,1,No,No,1,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,120.0,120.0,Churn,0.9901,0.9901,Churn Probability
+Male,0,Yes,Yes,72,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,Two year,No,Bank transfer (automatic),45.0,3240.0,No Churn,0.9984,0.0016,No Churn Probability

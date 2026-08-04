@@ -1,0 +1,53 @@
+# ==========================
+# Python Files
+# ==========================
+
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+
+# ==========================
+# Node / React Files
+# ==========================
+
+node_modules/
+dist/
+
+
+# ==========================
+# IDE Files
+# ==========================
+
+.idea/
+.vscode/
+
+
+# ==========================
+# Dataset Files
+# ==========================
+
+data/
+datasets/
+
+
+# ==========================
+# Machine Learning Model Files
+# ==========================
+
+# Ignore Random Forest model (large baseline model)
+backend/models/rf_churn_model.pkl
+
+
+# ==========================
+# Temporary Files
+# ==========================
+
+*.log
+.DS_Store
+Thumbs.db

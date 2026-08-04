@@ -1,0 +1,449 @@
+/* =====================================================
+   CUSTOMER CHURN ANALYTICS DASHBOARD
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#eef2f7;
+    font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+}
+
+/* Main Container */
+
+.p-8{
+    padding:40px;
+}
+
+.min-h-screen{
+    min-height:100vh;
+}
+
+.bg-gray-100{
+    background:#eef2f7;
+}
+
+/* ==============================
+   Dashboard Title
+================================ */
+
+.text-4xl{
+    font-size:2.2rem;
+}
+
+.mb-8{
+    margin-bottom:35px;
+}
+
+.text-gray-800{
+    color:#1f2937;
+}
+
+.font-bold{
+    font-weight:700;
+}
+
+h1{
+    text-align:center;
+    letter-spacing:1px;
+}
+
+/* ==============================
+   GRID
+================================ */
+
+.grid{
+    display:grid;
+}
+
+.grid-cols-1{
+    grid-template-columns:repeat(1,1fr);
+}
+
+.gap-6{
+    gap:25px;
+}
+
+.gap-8{
+    gap:30px;
+}
+
+.mb-10{
+    margin-bottom:45px;
+}
+
+.mt-10{
+    margin-top:45px;
+}
+
+@media(min-width:768px){
+
+.md\:grid-cols-4{
+grid-template-columns:repeat(4,1fr);
+}
+
+}
+
+@media(min-width:1024px){
+
+.lg\:grid-cols-2{
+grid-template-columns:repeat(2,1fr);
+}
+
+.lg\:col-span-2{
+grid-column:span 2;
+}
+
+}
+
+/* ==============================
+   CARDS
+================================ */
+
+.bg-white{
+    background:white;
+}
+
+.rounded-xl{
+    border-radius:18px;
+}
+
+.shadow-lg{
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.p-6{
+    padding:25px;
+}
+
+.bg-white:hover{
+
+transform:translateY(-6px);
+
+transition:.3s;
+
+box-shadow:0 20px 35px rgba(0,0,0,.15);
+
+}
+
+/* ==============================
+   TEXT
+================================ */
+
+.text-gray-500{
+
+color:#6b7280;
+
+font-size:15px;
+
+margin-bottom:10px;
+
+}
+
+.text-3xl{
+
+font-size:36px;
+
+font-weight:bold;
+
+}
+
+.text-blue-600{
+
+color:#2563eb;
+
+}
+
+.text-red-600{
+
+color:#dc2626;
+
+}
+
+.text-green-600{
+
+color:#16a34a;
+
+}
+
+.text-orange-600{
+
+color:#ea580c;
+
+}
+
+/* ==============================
+   SECTION TITLES
+================================ */
+
+h2{
+
+font-size:22px;
+
+margin-bottom:20px;
+
+color:#374151;
+
+}
+
+/* ==============================
+   CHARTS
+================================ */
+
+.recharts-wrapper{
+
+margin:auto;
+
+}
+
+.recharts-surface{
+
+outline:none;
+
+}
+
+/* ==============================
+   TABLE
+================================ */
+
+.overflow-x-auto{
+
+overflow-x:auto;
+
+}
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:15px;
+
+background:white;
+
+border-radius:10px;
+
+overflow:hidden;
+
+}
+
+thead{
+
+background:#2563eb;
+
+color:white;
+
+}
+
+th{
+
+padding:16px;
+
+font-size:15px;
+
+text-align:center;
+
+}
+
+td{
+
+padding:15px;
+
+text-align:center;
+
+font-size:15px;
+
+}
+
+tbody tr{
+
+border-bottom:1px solid #ececec;
+
+}
+
+tbody tr:nth-child(even){
+
+background:#f8fafc;
+
+}
+
+tbody tr:hover{
+
+background:#e0f2fe;
+
+transition:.3s;
+
+}
+
+/* ==============================
+   BADGES
+================================ */
+
+.bg-red-100{
+
+background:#fee2e2;
+
+}
+
+.text-red-700{
+
+color:#b91c1c;
+
+}
+
+.bg-orange-100{
+
+background:#ffedd5;
+
+}
+
+.text-orange-700{
+
+color:#c2410c;
+
+}
+
+.rounded-full{
+
+border-radius:50px;
+
+}
+
+.px-3{
+
+padding:8px 16px;
+
+}
+
+.py-1{
+
+padding-top:6px;
+
+padding-bottom:6px;
+
+display:inline-block;
+
+font-weight:600;
+
+}
+
+/* ==============================
+   LOADING
+================================ */
+
+.text-center{
+
+text-align:center;
+
+}
+
+.mt-20{
+
+margin-top:100px;
+
+}
+
+.text-xl{
+
+font-size:26px;
+
+color:#2563eb;
+
+}
+
+/* ==============================
+   PIE CHART LABELS
+================================ */
+
+.recharts-text{
+
+font-size:13px;
+
+font-weight:bold;
+
+}
+
+/* ==============================
+   TOOLTIP
+================================ */
+
+.recharts-default-tooltip{
+
+border-radius:10px !important;
+
+border:none !important;
+
+box-shadow:0 8px 25px rgba(0,0,0,.15);
+
+}
+
+/* ==============================
+   SCROLLBAR
+================================ */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+height:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#3b82f6;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#e5e7eb;
+
+}
+
+/* ==============================
+   RESPONSIVE
+================================ */
+
+@media(max-width:900px){
+
+.p-8{
+
+padding:20px;
+
+}
+
+.text-4xl{
+
+font-size:30px;
+
+}
+
+.text-3xl{
+
+font-size:28px;
+
+}
+
+h2{
+
+font-size:20px;
+
+}
+
+th,td{
+
+font-size:13px;
+
+padding:10px;
+
+}
+
+}
